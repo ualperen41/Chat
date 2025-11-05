@@ -39,7 +39,7 @@ Projeyi kendi bilgisayarında çalıştırmak için aşağıdaki adımları izle
 
 # Depoyu klonla
 
-git clone https://github.com/kullaniciadi/firebase-chat.git
+git clone https://github.com/ualperen41/Chat
 
 # Proje klasörüne gir
 
